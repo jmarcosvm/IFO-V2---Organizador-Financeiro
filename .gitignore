@@ -27,6 +27,9 @@ Thumbs.db
 *.tmp
 graphify-out/
 
+# Material de entrega da disciplina (fica só na máquina)
+apresentacao/
+
 # Bancos locais
 *.sqlite
 *.db
